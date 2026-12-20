@@ -8,16 +8,6 @@ Everything runs locally in memory. No backend server, no analytics, no external 
 
 ---
 
-## Install (Developer / Unpacked)
-
-1. Download or clone this repository.
-2. Open Microsoft Edge and go to `edge://extensions`.
-3. Turn on **Developer mode**.
-4. Click **Load unpacked** and select the folder containing `manifest.json`.
-5. Pin the shield icon from the toolbar puzzle menu if desired.
-
-*(After editing any file, click the reload arrow on the extension card and refresh your AI chat tab.)*
-
 ## Key Features
 
 - **Automatic paste scrubbing:** Intercepts pasted text and replaces detected items with placeholders like `[EMAIL_1]`, `[PHONE_1]`, `[CARD_1]`, `[API_KEY_1]`, and `[CUSTOM_1]`.
@@ -36,32 +26,8 @@ Everything runs locally in memory. No backend server, no analytics, no external 
 - **Auto-Restore caveat:** Restoring values on screen makes them readable to scripts running on that page. Leave it off if you prefer placeholders to stay masked.
 - **Privacy Policy:** https://Coldstatement.github.io/local-pii-scrubber/privacy-policy.html
 
-## Files
 
-| File | Purpose |
-|---|---|
-| `manifest.json` | MV3 manifest (`storage`, `activeTab`, 4 scoped hosts) |
-| `scrubber.js` | Detection and reversible masking engine |
-| `content.js` | Paste interception, undo banner, optional on-screen restore |
-| `popup.*` | Toggles and masked-item counter |
-| `options.*` | Custom keywords, allowlist, and optional support links |
-| `icons/` | `icon16.png`, `icon48.png`, `icon128.png`, `icon.svg` |
-| `privacy-policy.html` | Hosted via GitHub Pages for the Edge Add-ons store |
-
-## Publishing Notes (Edge Add-ons Store)
-
-Before uploading a package to Microsoft Partner Center, replace any remaining `YOUR_USERNAME` placeholders in `options.html` and zip only the extension files (excluding `README.md`, `privacy-policy.html`, and `.git/`), with `manifest.json` at the root of the archive.
-
-**PowerShell (Windows):**
-```powershell
-Compress-Archive -Path manifest.json,scrubber.js,content.js,popup.*,options.*,icons -DestinationPath ..\local-pii-scrubber-1.0.0.zip -Force
-```
-
-**macOS / Linux:**
-```bash
-zip -r ../local-pii-scrubber-1.0.0.zip manifest.json scrubber.js content.js popup.* options.* icons -x "*.DS_Store"
-```
 
 ## Feedback & Issues
 
-AI chat sites frequently update their editors. If pasting stops being intercepted on a supported site, please open an issue in this repository: https://github.com/Coldstatement/local-pii-scrubber/issues
+If pasting stops being intercepted on a supported site, please open an issue in this repository: https://github.com/Coldstatement/local-pii-scrubber/issues
