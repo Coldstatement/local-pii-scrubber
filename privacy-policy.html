@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local PII Scrubber - Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; font: 16px/1.6 system-ui, "Segoe UI", sans-serif; }
+    h1 { font-size: 28px; margin-bottom: 4px; }
+    h2 { font-size: 19px; margin-top: 32px; }
+    .meta { opacity: 0.7; margin-top: 0; }
+    li { margin-bottom: 6px; }
+    code { font-family: ui-monospace, Consolas, monospace; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <h1>Local PII Scrubber: Privacy Policy</h1>
+  <p class="meta">Last updated: December 20, 2026</p>
+
+  <p>Local PII Scrubber is a browser extension for Microsoft Edge. It masks sensitive text, such as email
+     addresses, phone numbers, card numbers and API keys, before you paste it into an AI chat. It does this
+     entirely on your device.</p>
+
+  <h2>Summary</h2>
+  <ul>
+    <li>All text is processed locally, in memory, inside your browser tab.</li>
+    <li>The extension collects zero personal data.</li>
+    <li>It uses zero analytics, telemetry, trackers or advertising.</li>
+    <li>It makes zero external network requests. There is no server.</li>
+  </ul>
+
+  <h2>What the extension processes</h2>
+  <p>When you paste text into a supported site (ChatGPT, Claude, Perplexity or Microsoft Copilot), the extension
+     reads the pasted text in your browser, replaces sensitive items with placeholders such as
+     <code>[EMAIL_1]</code>, and inserts the masked text. The mapping between each placeholder and its original
+     value is kept only in the memory of that tab. It is discarded when you close or reload the tab, and it is
+     never written to disk or to extension storage.</p>
+
+  <h2>What is stored on your device</h2>
+  <p>The extension uses <code>chrome.storage.local</code> to save only:</p>
+  <ul>
+    <li>Your on/off settings and toggles.</li>
+    <li>The custom keyword list and allowlist you type into the Options page.</li>
+    <li>A numeric counter of how many items were masked. It contains no text from your pastes.</li>
+  </ul>
+  <p>This data stays in your browser profile. It is not transmitted anywhere. You can clear the counter from the
+     popup, and you can remove all stored data by removing the extension.</p>
+
+  <h2>Optional on-screen restore</h2>
+  <p>If you turn on "Auto-Restore in Replies", the extension swaps placeholders in the page back to your original
+     values so replies are easier to read. This happens only in your open tab and only visually. Because the
+     website's own scripts can read the page they are displayed on, turn this feature off if you do not want
+     restored values to appear on screen. A button on the page lets you hide them again instantly.</p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>storage</strong>: saves your settings, lists and numeric counter locally.</li>
+    <li><strong>activeTab</strong>: lets the popup tell you whether the current tab is a supported site.</li>
+    <li><strong>Host access</strong> to chatgpt.com, claude.ai, www.perplexity.ai and copilot.microsoft.com:
+        lets the extension run on those sites only.</li>
+  </ul>
+
+  <h2>Third parties</h2>
+  <p>The extension shares nothing with anyone. The Options page contains optional links to donation pages. They
+     open only if you click them, and those sites have their own privacy policies.</p>
+
+  <h2>Children</h2>
+  <p>The extension collects no data from anyone, including children.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the updated version will be published at this address with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions? Contact: <strong>YOUR_EMAIL@example.com</strong></p>
+</body>
+</html>
